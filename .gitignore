@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Metadados e arquivos temporários
+*:Zone.Identifier
+.attach_pid*
